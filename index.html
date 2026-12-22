@@ -3,19 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Шиномонтаж — шиномонтаж в Волгограде · цены, запись</title>
-  <meta name="description" content="Шиномонтаж по записи в Волгограде: сезонная переобувка, балансировка, ремонт проколов, правка дисков. Цены на сайте, итог фиксируется до начала работ. Проспект им. В.И. Ленина, 63, Пн–Вс 8:00–20:00.">
-  <link rel="stylesheet" href="assets/main.css?v=mobile4">
+  <title>Шиномонтаж в Волгограде, цены и запись</title>
+  <meta name="description" content="Шиномонтаж по записи в Волгограде: сезонная переобувка, балансировка, ремонт проколов и правка дисков. Проспект им. В.И. Ленина, 63. Пн–Вс 8:00–20:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@500;600&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/home.css?v=hallmark2">
 </head>
 <body>
 <a href="#main" class="skip-link">Перейти к содержанию</a>
 
 <header class="hdr">
   <div class="wrap hdr__inner">
-    <a class="hdr__logo" href="index.html">
-      <span class="hdr__name">Шиномонтаж</span>
-    </a>
-    <nav class="hdr__nav js-nav" aria-label="Основное меню">
+    <a class="hdr__logo" href="index.html"><span class="hdr__name">Шиномонтаж</span></a>
+    <nav class="hdr__nav js-nav" id="main-nav" aria-label="Основное меню">
       <a href="index.html" aria-current="page">Главная</a>
       <a href="services.html">Услуги</a>
       <a href="prices.html">Цены</a>
@@ -26,85 +27,85 @@
       <a class="hdr__phone" href="tel:+79093882372">+7 (909) 388-23-72</a>
       <button class="btn btn-accent js-book" type="button">Записаться</button>
     </div>
-    <button class="nav-toggle js-nav-toggle" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    <button class="nav-toggle js-nav-toggle" type="button" aria-label="Меню" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main id="main">
 
-<section class="hero">
+<section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero__inner">
     <div class="hero__copy">
-      <h1>Переобувка за 40 минут, по записи</h1>
-      <p class="hero__sub">Шиномонтаж без очередей: 6 постов, Волгоград, проспект им. В.И. Ленина, 63. Итоговая цена фиксируется до начала работ.</p>
+      <h1 id="hero-title">Цены на шиномонтаж</h1>
+      <p class="hero__sub">Переобувка и ремонт по записи в Волгограде. Согласуем стоимость до начала работ.</p>
       <div class="hero__actions">
         <button class="btn btn-accent js-book" type="button">Записаться</button>
-        <a class="btn btn-ghost" href="#prices">К ценам</a>
+        <a class="btn btn-ghost" href="#prices">Открыть прайс</a>
       </div>
     </div>
-    <div class="hero__meta">
+    <div class="hero__meta" aria-label="О сервисе">
       <div><b>20</b><span>лет работы</span></div>
       <div><b>6</b><span>подъёмников</span></div>
-      <div><b>8–20</b><span>ежедневно</span></div>
+      <div><b>Ежедневно</b><span>с 8:00 до 20:00</span></div>
     </div>
   </div>
 </section>
 
-<section class="prices section" id="prices">
+<section class="prices" id="prices" aria-labelledby="prices-title">
   <div class="wrap">
-    <h2 class="prices__title">Цены</h2>
-    <p class="prices__note">За одно колесо, если не указан комплект. Цена фиксируется до начала работ.</p>
+    <div class="prices__top">
+      <h2 class="prices__title" id="prices-title">Прайс</h2>
+      <p class="prices__note">За одно колесо, если не указан комплект. Итоговая цена фиксируется до начала работ.</p>
+    </div>
 
     <div class="price-sheet">
-    <div class="price-groups">
+      <div class="price-groups">
+        <section class="pgroup pgroup--main" aria-labelledby="price-set-title">
+          <h3 class="pgroup__head" id="price-set-title">Сезонная переобувка, комплект 4 колеса</h3>
+          <table class="ptable">
+            <tbody>
+              <tr><td>Снятие и установка колёс</td><td>от 1 000 ₽</td></tr>
+              <tr><td>Монтаж и демонтаж шин, от R13 до R15</td><td>1 600 ₽</td></tr>
+              <tr><td>Монтаж и демонтаж шин, от R16 до R17</td><td>2 200 ₽</td></tr>
+              <tr><td>Монтаж и демонтаж шин, от R18 до R20</td><td>2 800 ₽</td></tr>
+              <tr><td>Балансировка комплекта</td><td>800 ₽</td></tr>
+              <tr class="ptable__lead"><td>Под ключ, от R13 до R15</td><td>3 400 ₽</td></tr>
+              <tr class="ptable__lead"><td>Под ключ, от R16 до R17</td><td>4 300 ₽</td></tr>
+              <tr class="ptable__lead"><td>Под ключ, от R18 до R20</td><td>5 200 ₽</td></tr>
+            </tbody>
+          </table>
+        </section>
 
-      <div class="pgroup pgroup--main">
-        <h3 class="pgroup__head">Сезонная переобувка — комплект 4 колеса</h3>
-        <table class="ptable">
-          <tbody>
-            <tr><td>Снятие и установка колёс</td><td>от 1 000 ₽</td></tr>
-            <tr><td>Монтаж и демонтаж шин, R13–R15</td><td>1 600 ₽</td></tr>
-            <tr><td>Монтаж и демонтаж шин, R16–R17</td><td>2 200 ₽</td></tr>
-            <tr><td>Монтаж и демонтаж шин, R18–R20</td><td>2 800 ₽</td></tr>
-            <tr><td>Балансировка комплекта</td><td>800 ₽</td></tr>
-            <tr class="ptable__lead"><td>Под ключ, R13–R15</td><td>3 400 ₽</td></tr>
-            <tr class="ptable__lead"><td>Под ключ, R16–R17</td><td>4 300 ₽</td></tr>
-            <tr class="ptable__lead"><td>Под ключ, R18–R20</td><td>5 200 ₽</td></tr>
-          </tbody>
-        </table>
+        <section class="pgroup" aria-labelledby="price-wheel-title">
+          <h3 class="pgroup__head" id="price-wheel-title">Работы с одним колесом</h3>
+          <table class="ptable">
+            <tbody>
+              <tr><td>Монтаж и демонтаж, от R13 до R15</td><td>250 ₽</td></tr>
+              <tr><td>Монтаж и демонтаж, от R16 до R17</td><td>350 ₽</td></tr>
+              <tr><td>Монтаж и демонтаж, от R18 до R20</td><td>450 ₽</td></tr>
+              <tr><td>Балансировка</td><td>200 ₽</td></tr>
+              <tr><td>Ремонт прокола, жгут</td><td>от 500 ₽</td></tr>
+              <tr><td>Ремонт прокола, грибок</td><td>700 ₽</td></tr>
+              <tr><td>Правка литого диска</td><td>от 900 ₽</td></tr>
+              <tr><td>Сварка кованого обода</td><td>от 1 500 ₽</td></tr>
+              <tr><td>Установка датчика давления</td><td>600 ₽</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="pgroup" aria-labelledby="price-extra-title">
+          <h3 class="pgroup__head" id="price-extra-title">Дополнительно</h3>
+          <table class="ptable">
+            <tbody>
+              <tr><td>Хранение комплекта за сезон</td><td>3 000 ₽</td></tr>
+              <tr><td>Выездной шиномонтаж по городу</td><td>от 2 500 ₽</td></tr>
+              <tr><td>Азот, 4 колеса</td><td>400 ₽</td></tr>
+              <tr><td>Мойка колёс перед монтажом</td><td>100 ₽ за колесо</td></tr>
+            </tbody>
+          </table>
+          <p class="pgroup__note">Внедорожники и низкопрофильная резина: коэффициент 1,3.</p>
+        </section>
       </div>
-
-      <div class="pgroup">
-        <h3 class="pgroup__head">Работы с одним колесом</h3>
-        <table class="ptable">
-          <tbody>
-            <tr><td>Монтаж и демонтаж, R13–R15</td><td>250 ₽</td></tr>
-            <tr><td>Монтаж и демонтаж, R16–R17</td><td>350 ₽</td></tr>
-            <tr><td>Монтаж и демонтаж, R18–R20</td><td>450 ₽</td></tr>
-            <tr><td>Балансировка</td><td>200 ₽</td></tr>
-            <tr><td>Ремонт прокола, жгут</td><td>от 500 ₽</td></tr>
-            <tr><td>Ремонт прокола, грибок</td><td>700 ₽</td></tr>
-            <tr><td>Правка литого диска</td><td>от 900 ₽</td></tr>
-            <tr><td>Сварка кованого обода</td><td>от 1 500 ₽</td></tr>
-            <tr><td>Установка датчика давления</td><td>600 ₽</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="pgroup">
-        <h3 class="pgroup__head">Дополнительно</h3>
-        <table class="ptable">
-          <tbody>
-            <tr><td>Хранение комплекта за сезон</td><td>3 000 ₽</td></tr>
-            <tr><td>Выездной шиномонтаж по городу</td><td>от 2 500 ₽</td></tr>
-            <tr><td>Азот, 4 колеса</td><td>400 ₽</td></tr>
-            <tr><td>Мойка колёс перед монтажом</td><td>100 ₽ за колесо</td></tr>
-          </tbody>
-        </table>
-        <p class="pgroup__note">Внедорожники и низкий профиль — коэффициент 1,3.</p>
-      </div>
-
-    </div>
     </div>
 
     <div class="prices__cta">
@@ -114,9 +115,9 @@
   </div>
 </section>
 
-<section class="services section section--bg">
+<section class="services" aria-labelledby="services-title">
   <div class="wrap">
-    <h2 class="plain-title">Работы</h2>
+    <h2 class="plain-title" id="services-title">Работы</h2>
     <ul class="services__list">
       <li><a href="services.html">Сезонная переобувка</a></li>
       <li><a href="services.html">Балансировка</a></li>
@@ -129,50 +130,52 @@
   </div>
 </section>
 
-<section class="how section">
+<section class="how" aria-labelledby="how-title">
   <div class="wrap">
-    <h2 class="plain-title">Как проходит визит</h2>
+    <h2 class="plain-title" id="how-title">Как проходит визит</h2>
     <ol class="how__steps">
-      <li><span class="how__n">01</span><b>Запись</b><span>по телефону или через форму, время выбираете вы</span></li>
-      <li><span class="how__n">02</span><b>Осмотр</b><span>колёса маркируются, диски и давление проверяются</span></li>
-      <li><span class="how__n">03</span><b>Работы</b><span>монтаж, балансировка, затяжка динамометрическим ключом</span></li>
-      <li><span class="how__n">04</span><b>Выдача</b><span>контроль давления и момента, квитанция на руки</span></li>
+      <li><span class="how__n">1</span><b>Запись</b><span>По телефону или через форму. Время выбираете вы.</span></li>
+      <li><span class="how__n">2</span><b>Осмотр</b><span>Маркируем колёса, проверяем диски и давление.</span></li>
+      <li><span class="how__n">3</span><b>Работы</b><span>Монтаж, балансировка и затяжка ключом с контролем момента.</span></li>
+      <li><span class="how__n">4</span><b>Выдача</b><span>Проверяем давление и момент затяжки, выдаём квитанцию.</span></li>
     </ol>
   </div>
 </section>
 
-<section class="story section section--bg">
+<section class="story" aria-labelledby="story-title">
   <div class="wrap story__grid">
-    <div class="story__visual" aria-hidden="true">
-      <svg viewBox="0 0 520 300" role="img" aria-label="Иллюстрация колеса и дорожной разметки">
-        <rect width="520" height="300" fill="#e7e9ed"/>
-        <path d="M0 224H520" stroke="#111316" stroke-width="76"/>
-        <path d="M0 224H520" stroke="#f4f5f7" stroke-width="4" stroke-dasharray="24 18"/>
-        <circle cx="252" cy="152" r="94" fill="#111316"/>
-        <circle cx="252" cy="152" r="68" fill="#d7dbe3"/>
-        <circle cx="252" cy="152" r="52" fill="#f4f5f7"/>
-        <circle cx="252" cy="152" r="16" fill="#e84a1e"/>
-        <g stroke="#4b525d" stroke-width="7" stroke-linecap="round">
+    <figure class="story__visual">
+      <svg viewBox="0 0 520 300" role="img" aria-labelledby="wheel-title wheel-desc">
+        <title id="wheel-title">Колесо на дороге</title>
+        <desc id="wheel-desc">Схематичное колесо и дорожная разметка</desc>
+        <rect width="520" height="300" fill="var(--color-paper-2)"/>
+        <path d="M0 224H520" stroke="var(--color-ink)" stroke-width="76"/>
+        <path d="M0 224H520" stroke="var(--color-plate-ink)" stroke-width="4" stroke-dasharray="24 18"/>
+        <circle cx="252" cy="152" r="94" fill="var(--color-ink)"/>
+        <circle cx="252" cy="152" r="68" fill="var(--color-paper-3)"/>
+        <circle cx="252" cy="152" r="52" fill="var(--color-plate-ink)"/>
+        <circle cx="252" cy="152" r="16" fill="var(--color-accent)"/>
+        <g stroke="var(--color-ink-2)" stroke-width="7" stroke-linecap="round">
           <path d="M252 100v36M252 168v36M200 152h36M268 152h36M215 115l26 26M263 163l26 26M289 115l-26 26M241 163l-26 26"/>
         </g>
       </svg>
-      <span>Работаем с колёсами каждый день</span>
-    </div>
+      <figcaption>Осмотр шины и диска перед работой</figcaption>
+    </figure>
     <div class="story__copy">
-      <h2 class="plain-title">Место, где всё начинается с осмотра</h2>
-      <p>Перед работой мастер проверяет состояние шины и диска, уточняет задачу и называет цену. Никаких дополнительных операций без согласования.</p>
+      <h2 class="plain-title" id="story-title">Сначала осмотр, затем работа</h2>
+      <p>Перед началом мастер проверяет шину и диск, уточняет задачу и называет цену. Дополнительные операции выполняются только после согласования.</p>
       <p>Сезонную смену можно пройти за один визит: снять колёса, смонтировать комплект, отбалансировать и затянуть крепёж с нужным моментом.</p>
-      <p>Если обнаружим повреждение, покажем его и объясним варианты до того, как начнём ремонт.</p>
+      <p>Если обнаружится повреждение, мастер покажет его и объяснит варианты до ремонта.</p>
       <a class="services__more" href="about.html">Подробнее о сервисе</a>
     </div>
   </div>
 </section>
 
-<section class="visit section">
+<section class="visit" aria-labelledby="visit-title">
   <div class="wrap visit__inner">
     <div>
-      <h2 class="plain-title">Заезжайте по записи</h2>
-      <p class="prices__note">Волгоград, проспект им. В.И. Ленина, 63. Работаем каждый день с 8:00 до 20:00.</p>
+      <h2 class="plain-title" id="visit-title">Запись и адрес</h2>
+      <p class="prices__note">Волгоград, проспект им. В.И. Ленина, 63. Каждый день с 8:00 до 20:00.</p>
     </div>
     <a class="btn btn-accent" href="contacts.html">Адрес и маршрут</a>
   </div>
@@ -184,7 +187,7 @@
   <div class="wrap ftr__grid">
     <div class="ftr__brand">
       <span class="ftr__name">Шиномонтаж</span>
-      <p>Шиномонтаж по записи. Волгоград, проспект им. В.И. Ленина, 63.</p>
+      <p>По записи в Волгограде. Проспект им. В.И. Ленина, 63.</p>
     </div>
     <nav aria-label="Разделы сайта">
       <a href="index.html">Главная</a>
@@ -195,8 +198,8 @@
     </nav>
     <address class="ftr__contacts">
       <a href="tel:+79093882372">+7 (909) 388-23-72</a>
-      <span>проспект им. В.И. Ленина, 63, Волгоград</span>
-      <span>Пн–Вс 8:00–20:00</span>
+      <span>Проспект им. В.И. Ленина, 63, Волгоград</span>
+      <span>Каждый день, с 8:00 до 20:00</span>
       <a href="mailto:info@shinservice.ru">info@shinservice.ru</a>
     </address>
   </div>
@@ -215,15 +218,7 @@
         <div class="form-grid">
           <label class="field"><span>Имя</span><input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться"></label>
           <label class="field"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 900 000-00-00"></label>
-          <label class="field"><span>Услуга</span>
-            <select name="service">
-              <option>Сезонная переобувка</option>
-              <option>Балансировка</option>
-              <option>Ремонт прокола</option>
-              <option>Правка диска</option>
-              <option>Хранение шин</option>
-            </select>
-          </label>
+          <label class="field"><span>Услуга</span><select name="service"><option>Сезонная переобувка</option><option>Балансировка</option><option>Ремонт прокола</option><option>Правка диска</option><option>Хранение шин</option></select></label>
           <label class="field"><span>Дата</span><input type="date" name="date"></label>
         </div>
         <p class="field__note">Макет: отправка формы не подключена.</p>
@@ -236,4 +231,3 @@
 <script src="assets/app.js" defer></script>
 </body>
 </html>
-
