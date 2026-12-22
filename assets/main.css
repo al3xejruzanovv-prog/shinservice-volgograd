@@ -278,10 +278,22 @@ iframe { width:100%; display:block }
 
 @media (max-width:520px) {
   .wrap { padding-inline:16px }
+  .hdr__inner { height:58px; gap:10px }
+  .hdr__name { font-size:16px }
+  .hdr__right { flex-direction:row; gap:8px; margin-left:auto }
+  .hdr__right .hdr__phone { display:none }
+  .hdr__right .btn { padding:9px 12px; font-size:13px }
+  .nav-toggle { padding:7px; }
+  .hdr__nav.nav-open { top:58px; padding:8px 16px }
   .section { padding-block:54px }
   .hero { padding-block:38px 44px }
+  .hero__inner { gap:28px }
+  .hero__actions { flex-direction:column; align-items:stretch }
+  .hero__actions .btn { width:100% }
   .hero__meta { font-size:14px }
-  .hero__meta > div { padding:10px 9px }
+  .hero__meta { grid-template-columns:1fr; border-left:0; border-top:1px solid var(--c-line) }
+  .hero__meta > div { padding:12px 0; border-right:0; border-bottom:1px solid var(--c-line); display:flex; align-items:baseline; gap:10px }
+  .hero__meta > div:last-child { border-bottom:0 }
   .hero__meta b { font-size:22px }
   .hero__meta span { font-size:12px; letter-spacing:.04em; text-transform:none }
   .services__list { grid-template-columns:1fr }
@@ -293,9 +305,9 @@ iframe { width:100%; display:block }
   .pgroup__head { font-size:18px; line-height:1.35; padding:14px 12px }
   .ptable td { padding:12px 10px; font-size:17px; line-height:1.45 }
   .ptable td:last-child { white-space:nowrap; font-weight:700 }
-  .price-sheet { padding:6px; }
+  .price-sheet { padding:0; border:0; box-shadow:none; background:transparent }
   .price-groups { gap:16px }
-  .pgroup { border-radius:8px }
+  .pgroup { border-radius:8px; border-left:0; border-right:0 }
   .pgroup__note { font-size:15px; padding:12px }
   .cta-row { flex-direction:column }
   .cta-row .prices__cta { width:100% }
@@ -307,6 +319,8 @@ iframe { width:100%; display:block }
   .story__grid { grid-template-columns:1fr; gap:24px }
   .story__visual { order:2 }
   .visit__inner { align-items:flex-start; flex-direction:column }
+  .prices__cta { flex-direction:column; align-items:stretch }
+  .prices__cta .btn { width:100% }
   .ftr__grid { grid-template-columns:1fr; gap:24px }
   .ftr__brand { grid-column:auto }
   .ftr__bottom { align-items:flex-start; flex-direction:column; font-size:14px }
