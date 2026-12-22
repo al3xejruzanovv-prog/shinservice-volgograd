@@ -1,246 +1,193 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>О сервисе — ШинСервис</title>
-  <link rel="stylesheet" href="assets/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О сервисе — ШинСервис, Волгоград</title>
+  <meta name="description" content="История ШинСервис: 20 лет работы в Волгограде на улице Землячки, 24. Честный шиномонтаж без навязывания лишнего.">
+  <link rel="stylesheet" href="assets/main.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Перейти к содержимому</a>
+<a href="#main" class="skip-link">Перейти к содержанию</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html"><span class="logo-badge">ШС</span><span class="logo-text"><b>ШинСервис</b><small>шиномонтаж · Волгоград</small></span></a>
-      <nav class="main-nav" aria-label="Основное меню">
-        <a href="index.html">Главная</a><a href="services.html">Услуги</a><a href="prices.html">Цены</a><a href="about.html">О сервисе</a><a href="contacts.html">Контакты</a>
-      </nav>
-      <a class="header-phone" href="tel:+78442553322">+7 (8442) 55-33-22</a>
-      <button class="btn btn-accent btn-sm js-book" type="button">Записаться</button>
-      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span></button>
+<header class="hdr">
+  <div class="wrap hdr__inner">
+    <a class="hdr__logo" href="index.html">
+      <span class="hdr__mark" aria-hidden="true">ШС</span>
+      <span class="hdr__name">ШинСервис</span>
+    </a>
+    <nav class="hdr__nav js-nav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="prices.html">Цены</a>
+      <a href="about.html" aria-current="page">О сервисе</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="hdr__right">
+      <a class="hdr__phone" href="tel:+78442553322">+7 (8442) 55-33-22</a>
+      <button class="btn btn-accent js-book" type="button">Записаться</button>
     </div>
-  </header>
+    <button class="nav-toggle js-nav-toggle" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
 
-  <main id="main">
+<main id="main">
 
-    <!-- Вводная секция -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">О сервисе</span>
-          <h2>Двадцать лет у одного перекрёстка</h2>
-          <p class="muted">Шиномонтаж «ШинСервис» на улице Землячки — не сетевой франчайзи и не временная точка. Это место, куда волгоградцы приезжают с первым снегом и с первыми лучами апрельского солнца уже два десятилетия.</p>
-        </div>
+<section class="section">
+  <div class="wrap">
+    <h1 class="plain-title">Двадцать лет у одного перекрёстка</h1>
+    <p class="prices__note">Не сетевой франчайзи — место, куда волгоградцы приезжают с первым снегом уже два десятилетия.</p>
+  </div>
+</section>
 
-        <p class="lead">В 2006 году мы открылись с двумя постами и одной задачей — делать работу честно и быстро. Сегодня у нас шесть постов, два из которых рассчитаны на крупногабаритные автомобили и внедорожники, и постоянная очередь из клиентов, которые уже знают: здесь не навяжут лишнего и не испортят диск.</p>
-        <p class="lead">За эти годы не изменился главный принцип: не менять то, что не требует замены. Если колесо можно отремонтировать — мы его ремонтируем. Если диск можно выправить — правим, а не убеждаем купить новый. Это скучно для маркетинга, зато клиенты возвращаются сезонами и приводят родственников.</p>
-        <p class="lead">Мы намеренно не расширялись ради расширения. Все мастера знакомы с машинами постоянных клиентов, помнят нюансы, звонят сами, если что-то пошло не по плану. Небольшой коллектив — это не слабость, это управляемое качество.</p>
-      </div>
-    </section>
-
-    <!-- Команда -->
-    <section class="section" style="background: var(--surface-alt, #f5f7fa);">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Люди</span>
-          <h2>Команда</h2>
-          <p class="muted">Небольшой коллектив, где каждый отвечает за свою зону работ.</p>
-        </div>
-
-        <div class="grid-3">
-          <div class="tile">
-            <div class="ico">
-              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-                <circle cx="24" cy="18" r="10" fill="var(--accent, #e63946)" opacity=".15"/>
-                <circle cx="24" cy="18" r="6" fill="var(--accent, #e63946)"/>
-                <path d="M8 42c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="var(--accent, #e63946)" stroke-width="2" fill="none"/>
-              </svg>
-            </div>
-            <h3>Сергей</h3>
-            <p class="muted" style="font-size:.9em; font-weight:600; margin-bottom:.4em;">Старший мастер</p>
-            <p>14 лет за балансировочным станком. Знает, почему руль «бьёт» на скорости 90, но не бьёт на 110 — и умеет это объяснить.</p>
-          </div>
-
-          <div class="tile">
-            <div class="ico">
-              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-                <circle cx="24" cy="18" r="10" fill="var(--accent, #e63946)" opacity=".15"/>
-                <circle cx="24" cy="18" r="6" fill="var(--accent, #e63946)"/>
-                <path d="M8 42c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="var(--accent, #e63946)" stroke-width="2" fill="none"/>
-              </svg>
-            </div>
-            <h3>Ильдар</h3>
-            <p class="muted" style="font-size:.9em; font-weight:600; margin-bottom:.4em;">Правка дисков и сварка</p>
-            <p>Восстанавливает литые и кованые диски после встречи с бордюром. Отличает «под замену» от «под правку» с первого взгляда.</p>
-          </div>
-
-          <div class="tile">
-            <div class="ico">
-              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-                <circle cx="24" cy="18" r="10" fill="var(--accent, #e63946)" opacity=".15"/>
-                <circle cx="24" cy="18" r="6" fill="var(--accent, #e63946)"/>
-                <path d="M8 42c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="var(--accent, #e63946)" stroke-width="2" fill="none"/>
-              </svg>
-            </div>
-            <h3>Анна</h3>
-            <p class="muted" style="font-size:.9em; font-weight:600; margin-bottom:.4em;">Запись и склад хранения</p>
-            <p>Ведёт запись, координирует посты и отвечает за учёт шин на складе хранения. Знает, у кого какая резина и где она лежит.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Цех -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Инфраструктура</span>
-          <h2>Как устроен цех</h2>
-          <p class="muted">Оборудование и пространство, которые делают работу быстрой и аккуратной.</p>
-        </div>
-
-        <div class="grid-4">
-          <div class="tile">
-            <div class="ico">
-              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-                <rect x="4" y="12" width="32" height="20" rx="4" fill="var(--accent, #e63946)" opacity=".12"/>
-                <rect x="8" y="16" width="6" height="12" rx="2" fill="var(--accent, #e63946)"/>
-                <rect x="18" y="16" width="6" height="12" rx="2" fill="var(--accent, #e63946)"/>
-                <rect x="28" y="16" width="4" height="12" rx="2" fill="var(--accent, #e63946)" opacity=".5"/>
-              </svg>
-            </div>
-            <h3>6 рабочих постов</h3>
-            <p>Позволяют одновременно обслуживать несколько автомобилей без простоев — особенно актуально в сезон переобувки.</p>
-          </div>
-
-          <div class="tile">
-            <div class="ico">
-              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-                <circle cx="20" cy="20" r="13" stroke="var(--accent, #e63946)" stroke-width="2.5" fill="none"/>
-                <circle cx="20" cy="20" r="5" fill="var(--accent, #e63946)"/>
-                <line x1="20" y1="4" x2="20" y2="10" stroke="var(--accent, #e63946)" stroke-width="2"/>
-                <line x1="20" y1="30" x2="20" y2="36" stroke="var(--accent, #e63946)" stroke-width="2"/>
-                <line x1="4" y1="20" x2="10" y2="20" stroke="var(--accent, #e63946)" stroke-width="2"/>
-                <line x1="30" y1="20" x2="36" y2="20" stroke="var(--accent, #e63946)" stroke-width="2"/>
-              </svg>
-            </div>
-            <h3>2 поста для внедорожников</h3>
-            <p>Оснащены подъёмниками с увеличенной грузоподъёмностью. Принимаем SUV, пикапы и коммерческий транспорт.</p>
-          </div>
-
-          <div class="tile">
-            <div class="ico">
-              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-                <rect x="6" y="8" width="28" height="24" rx="3" stroke="var(--accent, #e63946)" stroke-width="2" fill="none"/>
-                <line x1="6" y1="16" x2="34" y2="16" stroke="var(--accent, #e63946)" stroke-width="1.5"/>
-                <line x1="6" y1="24" x2="34" y2="24" stroke="var(--accent, #e63946)" stroke-width="1.5"/>
-                <line x1="20" y1="8" x2="20" y2="32" stroke="var(--accent, #e63946)" stroke-width="1.5"/>
-              </svg>
-            </div>
-            <h3>Склад хранения шин</h3>
-            <p>Отдельная отапливаемая зона для сезонного хранения комплектов. Каждое колесо маркируется и фотографируется при приёмке.</p>
-          </div>
-
-          <div class="tile">
-            <div class="ico">
-              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-                <rect x="8" y="18" width="24" height="14" rx="3" fill="var(--accent, #e63946)" opacity=".12"/>
-                <rect x="8" y="18" width="24" height="14" rx="3" stroke="var(--accent, #e63946)" stroke-width="2"/>
-                <path d="M14 18v-4a6 6 0 1 1 12 0v4" stroke="var(--accent, #e63946)" stroke-width="2" fill="none"/>
-                <circle cx="20" cy="25" r="2" fill="var(--accent, #e63946)"/>
-              </svg>
-            </div>
-            <h3>Зона ожидания</h3>
-            <p>Удобные кресла, бесплатный кофе и Wi-Fi. Среднее время переобувки одного автомобиля — 25–35 минут.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Принципы -->
-    <section class="section" style="background: var(--surface-alt, #f5f7fa);">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Стандарты</span>
-          <h2>Принципы работы</h2>
-          <p class="muted">Правила, которые мы соблюдаем на каждом автомобиле — без исключений.</p>
-        </div>
-
-        <ol style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:1.25rem; max-width:680px;">
-          <li style="display:flex; gap:1.25rem; align-items:flex-start;">
-            <span style="font-size:1.5rem; font-weight:700; color:var(--accent,#e63946); min-width:2.5rem; line-height:1.3;">01</span>
-            <div>
-              <strong>Смета до начала работ.</strong>
-              <span> Называем стоимость заранее — до того, как снять первое колесо. Если в процессе находим что-то дополнительное, сначала звоним, потом делаем.</span>
-            </div>
-          </li>
-          <li style="display:flex; gap:1.25rem; align-items:flex-start;">
-            <span style="font-size:1.5rem; font-weight:700; color:var(--accent,#e63946); min-width:2.5rem; line-height:1.3;">02</span>
-            <div>
-              <strong>Маркировка каждого колеса.</strong>
-              <span> Перед снятием помечаем колёса мелом или маркером: какое стояло где. При возможности ротации — предупреждаем и согласовываем.</span>
-            </div>
-          </li>
-          <li style="display:flex; gap:1.25rem; align-items:flex-start;">
-            <span style="font-size:1.5rem; font-weight:700; color:var(--accent,#e63946); min-width:2.5rem; line-height:1.3;">03</span>
-            <div>
-              <strong>Затяжка динамометрическим ключом.</strong>
-              <span> Гайки крепятся с усилием, рекомендованным производителем автомобиля. Не больше — не меньше. Это занимает две лишних минуты, но исключает открученное колесо на трассе.</span>
-            </div>
-          </li>
-          <li style="display:flex; gap:1.25rem; align-items:flex-start;">
-            <span style="font-size:1.5rem; font-weight:700; color:var(--accent,#e63946); min-width:2.5rem; line-height:1.3;">04</span>
-            <div>
-              <strong>Звонок, если вышли за рамки.</strong>
-              <span> Обнаружили повреждение, которое не обсуждалось? Прерываемся и звоним. Работа без согласования — не наш стиль.</span>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="section">
-      <div class="container" style="text-align:center;">
-        <div class="section-head">
-          <h2>Приезжайте познакомиться</h2>
-          <p class="muted">Мы на улице Землячки, 24 — рядом с ТЦ «Стройдвор», Дзержинский район. Принимаем без предварительной записи, но по записи — без очереди.</p>
-        </div>
-        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
-          <a class="btn btn-ghost" href="contacts.html">Контакты</a>
-          <a class="btn btn-accent" href="services.html">Услуги</a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div><div class="logo" style="color:#fff"><span class="logo-badge">ШС</span><span class="logo-text"><b>ШинСервис</b><small style="color:#9aa3ad">шиномонтаж · Волгоград</small></span></div><p class="muted" style="color:#9aa3ad">Сезонная переобувка, балансировка, ремонт проколов и правка дисков. Ул. Землячки, 24.</p></div>
-      <div><div class="footer-h">Разделы</div><div class="footer-links"><a href="index.html">Главная</a><a href="services.html">Услуги</a><a href="prices.html">Цены</a><a href="about.html">О сервисе</a><a href="contacts.html">Контакты</a></div></div>
-      <div><div class="footer-h">Контакты</div><div class="footer-links"><a href="tel:+78442553322">+7 (8442) 55-33-22</a><span>ул. Землячки, 24, Волгоград</span><span>Пн–Вс 8:00–20:00</span><a href="mailto:info@shinservice.ru">info@shinservice.ru</a></div></div>
+<section class="section section--bg">
+  <div class="wrap">
+    <div class="about-text">
+      <p>В 2006 году открылись с двумя постами и одной задачей — делать работу честно и быстро. Сегодня у нас шесть постов, два из которых — для крупногабаритных авто и внедорожников.</p>
+      <p>Мы намеренно не расширялись ради расширения. Все мастера знакомы с машинами постоянных клиентов, помнят нюансы, звонят сами, если что-то пошло не по плану. Небольшой коллектив — это не слабость, это управляемое качество.</p>
+      <p>Главный принцип: не менять то, что не требует замены. Если колесо можно отремонтировать — ремонтируем. Если диск можно выправить — правим, а не убеждаем купить новый.</p>
     </div>
-    <div class="container footer-bottom"><span>© <span class="js-year">2026</span> «ШинСервис», Волгоград</span><span>Макет для презентации заказчику</span></div>
-  </footer>
+  </div>
+</section>
 
-  <div class="modal-overlay" id="modal-book" role="dialog" aria-modal="true">
-    <div class="modal-card">
-      <button class="modal-x" type="button" aria-label="Закрыть">&times;</button>
-      <h3 class="modal-title">Запись на шиномонтаж</h3>
-      <div class="modal-body">
-        <div class="form-grid">
-          <label class="field">Имя<input type="text" name="name" placeholder="Как к вам обращаться"></label>
-          <label class="field">Телефон<input type="tel" name="phone" placeholder="+7 ___ ___-__-__"></label>
-          <label class="field">Услуга<select name="service"><option>Сезонная переобувка</option><option>Балансировка</option><option>Ремонт прокола</option><option>Правка диска</option><option>Хранение шин</option></select></label>
-          <label class="field">Дата<input type="date" name="date"></label>
+<section class="section">
+  <div class="wrap">
+    <h2 class="plain-title">Команда</h2>
+    <p class="prices__note">Небольшой коллектив, где каждый отвечает за свою зону работ.</p>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-ico" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="12" r="6"/><path d="M4 32c0-6.627 5.373-12 12-12s12 5.373 12 12"/></svg>
         </div>
-        <p class="muted">Макет: отправка формы не подключена.</p>
-        <button class="btn btn-accent" type="button">Отправить заявку</button>
+        <h3>Сергей</h3>
+        <p class="team-role">Старший мастер</p>
+        <p>14 лет за балансировочным станком. Знает, почему руль «бьёт» на скорости 90, но не бьёт на 110.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-ico" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="12" r="6"/><path d="M4 32c0-6.627 5.373-12 12-12s12 5.373 12 12"/></svg>
+        </div>
+        <h3>Алексей</h3>
+        <p class="team-role">Мастер по монтажу</p>
+        <p>9 лет в профессии. Умеет снимать и ставить колёса так, чтобы не поцарапать диск даже на ржавых шпильках.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-ico" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="12" r="6"/><path d="M4 32c0-6.627 5.373-12 12-12s12 5.373 12 12"/></svg>
+        </div>
+        <h3>Марина</h3>
+        <p class="team-role">Оператор</p>
+        <p>10 лет на приеме. Запоминает клиентов по голосу, предупреждает о дожде или снеге, если забыли сменить шины.</p>
       </div>
     </div>
   </div>
+</section>
 
-  <script src="assets/app.js" defer></script>
+<section class="section section--bg">
+  <div class="wrap">
+    <h2 class="plain-title">Как устроен цех</h2>
+    <p class="prices__note">Оборудование и пространство, которые делают работу быстрой и аккуратной.</p>
+    <div class="eq-grid">
+      <div class="eq-item"><b>Учебная зона</b><span>Машины-препараты для отработки сложных сценариев без риска испортить заказную машину.</span></div>
+      <div class="eq-item"><b>Слесарный участок</b><span>Ремонтная зона для несложных работ — замена датчиков, ремонт проколов, балансировка.</span></div>
+      <div class="eq-item"><b>Зона хранения</b><span>Конвейерные стеллажи с маркировкой — каждый комплект в своём месте.</span></div>
+      <div class="eq-item"><b>Мойка</b><span>Промежуточная мойка перед монтажом — чистое колесо и диск, видим все повреждения.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="plain-title">Принципы работы</h2>
+    <p class="prices__note">Правила, которые соблюдаем на каждом автомобиле — без исключений.</p>
+    <div class="principle-grid">
+      <div class="principle-item">
+        <div class="principle-num">01</div>
+        <div><b>Честность</b><span>Если ремонт невозможен — говорим об этом до начала работ, а не продолжаем «в надежде».</span></div>
+      </div>
+      <div class="principle-item">
+        <div class="principle-num">02</div>
+        <div><b>Контроль момента</b><span>Колёса затягиваем моментным ключом по регламенту производителя, а не «на глаз».</span></div>
+      </div>
+      <div class="principle-item">
+        <div class="principle-num">03</div>
+        <div><b>Гарантия</b><span>На все выполненные работы — 30 дней. Возвращайтесь, если что-то не так.</span></div>
+      </div>
+      <div class="principle-item">
+        <div class="principle-num">04</div>
+        <div><b>Документы</b><span>Заказ-наряд на каждый заезд. Квитанция при выдаче. Никаких словесных соглашений.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--bg">
+  <div class="wrap">
+    <h2 class="plain-title">Приезжайте познакомиться</h2>
+    <p class="prices__note">Землячки, 24, рядом с ТЦ «Стройдвор», Дзержинский район. По записи — без очереди.</p>
+    <div class="prices__cta">
+      <a class="btn btn-accent" href="contacts.html">Контакты</a>
+      <a class="btn btn-ghost" href="services.html">Услуги</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__grid">
+    <div class="ftr__brand">
+      <span class="hdr__mark" aria-hidden="true">ШС</span>
+      <span class="ftr__name">ШинСервис</span>
+      <p>Шиномонтаж по записи. Волгоград, ул. Землячки, 24.</p>
+    </div>
+    <nav aria-label="Разделы сайта">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="prices.html">Цены</a>
+      <a href="about.html">О сервисе</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <address class="ftr__contacts">
+      <a href="tel:+78442553322">+7 (8442) 55-33-22</a>
+      <span>ул. Землячки, 24, Волгоград</span>
+      <span>Пн–Вс 8:00–20:00</span>
+      <a href="mailto:info@shinservice.ru">info@shinservice.ru</a>
+    </address>
+  </div>
+  <div class="wrap ftr__bottom">
+    <span>© <span class="js-year"></span> ШинСервис, Волгоград</span>
+    <span>Макет для заказчика</span>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="modal-book" role="dialog" aria-modal="true" aria-labelledby="book-a-t">
+  <div class="modal-card">
+    <button class="modal-x" type="button" aria-label="Закрыть">&times;</button>
+    <h3 class="modal-title" id="book-a-t">Запись на шиномонтаж</h3>
+    <div class="modal-body">
+      <form>
+        <div class="form-grid">
+          <label class="field"><span>Имя</span><input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться"></label>
+          <label class="field"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 900 000-00-00"></label>
+          <label class="field"><span>Услуга</span>
+            <select name="service">
+              <option>Сезонная переобувка</option>
+              <option>Балансировка</option>
+              <option>Ремонт прокола</option>
+              <option>Правка диска</option>
+              <option>Хранение шин</option>
+            </select>
+          </label>
+          <label class="field"><span>Дата</span><input type="date" name="date"></label>
+        </div>
+        <p class="field__note">Макет: отправка формы не подключена.</p>
+        <button class="btn btn-accent" type="button">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js" defer></script>
 </body>
 </html>

@@ -7,23 +7,28 @@
     else { document.addEventListener('DOMContentLoaded', fn); }
   }
 
-  /* ---------- Мобильное меню ---------- */
+  /* Год в футере */
+  function initYear() {
+    var nodes = document.querySelectorAll('.js-year');
+    var y = String(new Date().getFullYear());
+    for (var i = 0; i < nodes.length; i++) { nodes[i].textContent = y; }
+  }
+
+  /* Мобильное меню */
   function initNav() {
-    var toggle = document.querySelector('.nav-toggle');
-    var nav = document.querySelector('.main-nav');
+    var toggle = document.querySelector('.js-nav-toggle');
+    var nav = document.querySelector('.js-nav');
     if (!toggle || !nav) { return; }
 
     function closeNav() {
       nav.classList.remove('nav-open');
       toggle.setAttribute('aria-expanded', 'false');
-      toggle.setAttribute('aria-label', 'Открыть меню');
     }
 
     toggle.addEventListener('click', function (e) {
       e.stopPropagation();
       var open = nav.classList.toggle('nav-open');
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      toggle.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
     });
 
     document.addEventListener('click', function (e) {
@@ -39,14 +44,7 @@
     });
   }
 
-  /* ---------- Год в футере ---------- */
-  function initYear() {
-    var nodes = document.querySelectorAll('.js-year');
-    var y = String(new Date().getFullYear());
-    for (var i = 0; i < nodes.length; i++) { nodes[i].textContent = y; }
-  }
-
-  /* ---------- Модальные окна ---------- */
+  /* Модальное окно: запись */
   function openModal(id) {
     var modal = document.getElementById(id);
     if (!modal || !modal.classList.contains('modal-overlay')) { return; }
@@ -67,26 +65,15 @@
     for (var i = 0; i < open.length; i++) { closeModal(open[i]); }
   }
 
-  /* Публичный хук для 3D-сцены */
+  /* Публичный хук */
   window.__openModal = function (id) { openModal(id); };
 
   function initModals() {
-    /* Открытие по data-modal="id" */
+    /* Открытие по .js-book */
     document.addEventListener('click', function (e) {
-      var trigger = e.target.closest ? e.target.closest('[data-modal]') : null;
-      if (trigger) {
-        e.preventDefault();
-        openModal(trigger.getAttribute('data-modal'));
-        return;
-      }
-      /* Кнопки записи */
       if (e.target.closest && e.target.closest('.js-book')) {
         e.preventDefault();
-        var book = document.getElementById('modal-book');
-        if (book) {
-          closeAllModals();
-          openModal('modal-book');
-        }
+        openModal('modal-book');
         return;
       }
       /* Крестик */
