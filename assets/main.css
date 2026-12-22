@@ -196,6 +196,29 @@ img { display:block; max-width:100% }
   .ptable td { padding:8px 12px; font-size:14.5px }
 }
 
+/* Mobile is a separate composition, not a scaled desktop page. */
+@media (max-width:600px) {
+  body { font-size:18px; }
+  .hdr__inner { position:relative; }
+  .hdr__logo { flex:1; }
+  .hdr__right { margin-left:auto; }
+  .hero__inner { display:flex; flex-direction:column; align-items:stretch; gap:30px; }
+  .hero__copy h1 { max-width:11ch; }
+  .hero__sub { max-width:none; }
+  .hero__meta { order:2; width:100%; }
+  .prices { padding-top:42px; }
+  .price-sheet { width:100%; }
+  .price-groups { width:100%; }
+  .pgroup { width:100%; }
+  .ptable { table-layout:fixed; }
+  .ptable td:first-child { width:66%; overflow-wrap:anywhere; }
+  .ptable td:last-child { width:34%; text-align:right; }
+  .story__grid { display:flex; flex-direction:column; }
+  .story__copy { order:1; }
+  .story__visual { order:2; width:100%; }
+  .services__list li, .how__steps li, .srv-card, .team-card, .eq-item { padding:16px; }
+}
+
 /* SERVICES (page-specific) */
 .srv-grid { display:grid; gap:14px }
 .srv-card { background:var(--c-surface); border:1px solid var(--c-line); border-radius:var(--radius); padding:16px; display:flex; flex-direction:column; gap:8px }
