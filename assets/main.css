@@ -369,3 +369,35 @@ iframe { width:100%; display:block }
 @media (prefers-reduced-motion:reduce) {
   * { animation-duration:.001ms !important; transition-duration:.001ms !important; scroll-behavior:auto !important }
 }
+
+/* Final mobile override: one full-width content item per row. */
+@media (max-width:600px) {
+  .price-groups,
+  .srv-grid,
+  .eq-grid,
+  .team-grid,
+  .principle-grid,
+  .how__steps,
+  .services__list { grid-template-columns:minmax(0,1fr) !important; }
+  .price-groups { gap:16px; }
+  .srv-grid { gap:12px; }
+  .srv-card {
+    display:grid;
+    grid-template-columns:40px minmax(0,1fr);
+    gap:8px 12px;
+    padding:16px;
+    min-width:0;
+  }
+  .srv-ico { grid-column:1; grid-row:1 / span 3; width:32px; height:32px; }
+  .srv-card h2, .srv-card p, .srv-card .srv-link { grid-column:2; min-width:0; }
+  .srv-card h2 { font-size:18px; line-height:1.3; }
+  .srv-card p { font-size:16px; line-height:1.55; }
+  .how__steps li { grid-template-columns:40px minmax(0,1fr); }
+  .how__steps li > span:last-child { grid-column:2; }
+  .eq-item { padding:16px; }
+  .eq-item b { font-size:17px; }
+  .eq-item span { font-size:16px; line-height:1.5; }
+  .team-card { padding:18px; }
+  .team-card h3 { font-size:18px; }
+  .team-card p { font-size:16px; line-height:1.5; }
+}
